@@ -1,1 +1,21 @@
-init
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporales y logs
+*.log
+*.tmp
+tmp/
+
+# Datos sensibles — NO versionar exportaciones reales del sistema
+# (contienen RUT, teléfono y correo de ciudadanos)
+*.csv
+exportaciones/
+datos-reales/
